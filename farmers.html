@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chafee Shop - Produtór Lokál</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-coffee"></i>
+                    <span>Chafee Shop</span>
+                </a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> Sobre Nós</a></li>
+                    <li><a href="order.html"><i class="fas fa-coffee"></i> Menu & Ordena</a></li>
+                    <li><a href="farmers.html" class="active"><i class="fas fa-users"></i> Produtór Lokál</a></li>
+                    <li><a href="#" id="cart-toggle"><i class="fas fa-shopping-cart"></i> Karréta (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn-language" id="language-btn">PT/TET</button>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Karréta Ordena</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="sidebar-cart-items">
+            <p class="empty-cart">Karréta ordena vaziu.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                Total: $<span id="sidebar-cart-total">0.00</span>
+            </div>
+            <button class="btn-checkout" id="checkout-btn">Checkout ho QR</button>
+            <button class="btn-clear" id="clear-cart">Hamoos karréta</button>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1 class="animate-on-scroll">Produtór <span class="highlight">Lokál</span></h1>
+            <p class="animate-on-scroll animate-delay-1">Konese sira ne'ebé prodús kafe delísiosu ba ita</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Intro -->
+        <section class="farmers-intro animate-on-scroll">
+            <p>Chafee Shop servisu direta ho liu produtór 300 iha Timor-Leste. Sira mak ema ne'ebé ho laran tomak kuda, kuidadu, no prosesa kafe ho qualidade aas. Husi ordena kafe iha ami, ita ajuda sustenta família sira no dezenvolve ekonomia lokál.</p>
+        </section>
+
+        <!-- Farmers Grid -->
+        <section class="farmers-grid">
+            <div class="farmer-card animate-on-scroll animate-delay-1">
+                <div class="farmer-image">
+                    <img src="https://images.unsplash.com/photo-1596352914528-8d8f5b1d2e7a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="João da Costa" loading="lazy">
+                </div>
+                <div class="farmer-info">
+                    <h3>João da Costa</h3>
+                    <p class="farmer-location"><i class="fas fa-map-marker-alt"></i> Ermera, Letefoho</p>
+                    <p class="farmer-story">João prodús kafe arabika iha rai ho altitude 1500m. Nia utiliza métodu orgániku no transmite koñesimentu ba jerasaun foun.</p>
+                    <div class="farmer-products">
+                        <span>Produtu: Arabika</span>
+                    </div>
+                </div>
+            </div>
+            <div class="farmer-card animate-on-scroll animate-delay-2">
+                <div class="farmer-image">
+                    <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Maria Fernandes" loading="lazy">
+                </div>
+                <div class="farmer-info">
+                    <h3>Maria Fernandes</h3>
+                    <p class="farmer-location"><i class="fas fa-map-marker-alt"></i> Aileu, Maubisse</p>
+                    <p class="farmer-story">Maria lidera grupu feto produtór kafe iha Aileu. Sira prodús robusta ho prosesa tradisionál ne'ebé úniku.</p>
+                    <div class="farmer-products">
+                        <span>Produtu: Robusta</span>
+                    </div>
+                </div>
+            </div>
+            <div class="farmer-card animate-on-scroll animate-delay-3">
+                <div class="farmer-image">
+                    <img src="https://images.unsplash.com/photo-1629469824861-3fd905b6f550?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Carlos dos Santos" loading="lazy">
+                </div>
+                <div class="farmer-info">
+                    <h3>Carlos dos Santos</h3>
+                    <p class="farmer-location"><i class="fas fa-map-marker-alt"></i> Liquiçá, Bazartete</p>
+                    <p class="farmer-story">Carlos espesialista iha prosesa honey, ne'ebé fó sabor manas no distinsaun ba kafe Liquiçá.</p>
+                    <div class="farmer-products">
+                        <span>Produtu: Honey Process</span>
+                    </div>
+                </div>
+            </div>
+            <div class="farmer-card animate-on-scroll animate-delay-4">
+                <div class="farmer-image">
+                    <img src="https://images.unsplash.com/photo-1605512964478-19f89af1f0a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Ana Pereira" loading="lazy">
+                </div>
+                <div class="farmer-info">
+                    <h3>Ana Pereira</h3>
+                    <p class="farmer-location"><i class="fas fa-map-marker-alt"></i> Bobonaro, Maliana</p>
+                    <p class="farmer-story">Ana inova ho kafe orgániku sertifikadu, no aktiva iha asosiasaun produtór feto.</p>
+                    <div class="farmer-products">
+                        <span>Produtu: Orgániku</span>
+                    </div>
+                </div>
+            </div>
+            <div class="farmer-card animate-on-scroll animate-delay-5">
+                <div class="farmer-image">
+                    <img src="https://images.unsplash.com/photo-1606245470954-3c8bdccaf762?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Pedro Alves" loading="lazy">
+                </div>
+                <div class="farmer-info">
+                    <h3>Pedro Alves</h3>
+                    <p class="farmer-location"><i class="fas fa-map-marker-alt"></i> Manufahi, Same</p>
+                    <p class="farmer-story">Pedro esperténsia tinan 30 iha kafe. Nia koñese variedade lokál no métudu prosesa tradisional.</p>
+                    <div class="farmer-products">
+                        <span>Produtu: Robusta, Arabika</span>
+                    </div>
+                </div>
+            </div>
+            <div class="farmer-card animate-on-scroll animate-delay-6">
+                <div class="farmer-image">
+                    <img src="https://images.unsplash.com/photo-1556911220-bda9f7f7597e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Luisa Soares" loading="lazy">
+                </div>
+                <div class="farmer-info">
+                    <h3>Luisa Soares</h3>
+                    <p class="farmer-location"><i class="fas fa-map-marker-alt"></i> Covalima, Fatululik</p>
+                    <p class="farmer-story">Luisa esforsu atu reintroduz variedade kafe tradisionál ne'ebé gasta ona, ho apoiu husi Chafee Shop.</p>
+                    <div class="farmer-products">
+                        <span>Produtu: Espesial</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Support Message -->
+        <section class="support-message animate-on-scroll">
+            <h2>Suporta Produtór Lokál</h2>
+            <p>Kada xícara kafe ne'ebé ita hemu konta ba futuru produtór sira. Obrigado ba ita nia apoiu.</p>
+            <a href="order.html" class="btn-primary">Ordena Agora <i class="fas fa-arrow-right"></i></a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section animate-on-scroll">
+                <div class="footer-logo">
+                    <i class="fas fa-coffee"></i>
+                    <h3>Chafee Shop</h3>
+                </div>
+                <p>Kafe Tradisional Timor-Leste. Servisu direta ho produtór lokál atu hasa'e agrikultura nasaun nian.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-section animate-on-scroll animate-delay-1">
+                <h4>Ligasaun Rápidu</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">Sobre Nós</a></li>
+                    <li><a href="order.html">Menu & Ordena</a></li>
+                    <li><a href="farmers.html">Produtór Lokál</a></li>
+                    <li><a href="#">Termu no Kondisaun</a></li>
+                </ul>
+            </div>
+            <div class="footer-section animate-on-scroll animate-delay-2">
+                <h4>Kontaktu Ami</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> Av. Bispo Medeiros, Dili, Timor-Leste</li>
+                    <li><i class="fas fa-phone"></i> +670 333 4444</li>
+                    <li><i class="fas fa-envelope"></i> info@chafeeshop.tl</li>
+                    <li><i class="fas fa-clock"></i> Segunda - Sesta: 7:00 - 20:00</li>
+                </ul>
+            </div>
+            <div class="footer-section animate-on-scroll animate-delay-3">
+                <h4>Newsletter</h4>
+                <p>Asina ba ami nia newsletter atu hetan informasaun foun kona-ba kafe no promosaun.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Ita nia email" required>
+                    <button type="submit">Asina</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 Chafee Shop. Direitu hotu-hotu preserva. Website dedikadu ba produtór agrikultura Timor-Leste.</p>
+            <div class="payment-methods">
+                <i class="fas fa-qrcode" title="QR Code"></i>
+                <i class="fab fa-cc-visa" title="Visa"></i>
+                <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+                <i class="fas fa-mobile-alt" title="Mobile Payment"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

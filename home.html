@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós - Chafee Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-coffee"></i>
+                    <span>Chafee Shop</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html" class="active"><i class="fas fa-info-circle"></i> Sobre Nós</a></li>
+                    <li><a href="order.html"><i class="fas fa-coffee"></i> Menu & Ordena</a></li>
+                    <li><a href="farmers.html"><i class="fas fa-users"></i> Produtór Lokál</a></li>
+                    <li><a href="#" id="cart-toggle"><i class="fas fa-shopping-cart"></i> Karréta (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </div>
+            
+            <div class="nav-buttons">
+                <button class="btn-login" id="login-btn"><i class="fas fa-user"></i> Login</button>
+                <button class="btn-language" id="language-btn">PT/TET</button>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Karréta Ordena</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="sidebar-cart-items">
+            <p class="empty-cart">Karréta ordena vaziu.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                Total: $<span id="sidebar-cart-total">0.00</span>
+            </div>
+            <button class="btn-checkout" id="checkout-btn">Checkout ho QR</button>
+            <button class="btn-clear" id="clear-cart">Hamoos karréta</button>
+        </div>
+    </div>
+
+    <!-- About Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Sobre <span class="highlight">Chafee Shop</span></h1>
+            <p class="subtitle">Ita nia istória, misaun, no kompromisu ho produtór kafe Timor-Leste</p>
+        </div>
+    </header>
+
+    <!-- About Content -->
+    <main class="container">
+        <!-- Mission Section -->
+        <section class="about-section">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2><i class="fas fa-bullseye"></i> Ita Nia Misaun</h2>
+                    <p>Chafee Shop kria iha tinan 2020 ho objetivu prinsipál atu suporta produtór kafe lokál iha Timor-Leste. Ami observa katak produtór sira iha desafiu boot atu hetan merkadu no presiu ne'ebé justu ba sira nia produtu kafee.</p>
+                    <p>Husi ami nia sistema online, ami kria ligasaun direta entre konsumidor no produtór, halai sistema komérsiu ne'ebé transparente no justu ba hotu-hotu parte.</p>
+                    
+                    <h3><i class="fas fa-handshake"></i> Valór sira</h3>
+                    <ul class="values-list">
+                        <li><strong>Transparénsia:</strong> Ita hatene husi ne'ebé mai ita nia kafe no ba osan ne'ebé produtór simu</li>
+                        <li><strong>Komérsiu Justu:</strong> Produtór simu presiu ne'ebé justu, minimum 30% aas liu merkadu tradisionál</li>
+                        <li><strong>Kualitas:</strong> Kafee organiku, la utiliza pesticida sintétiku, prosesu tradisionál</li>
+                        <li><strong>Sustentabilidade:</strong> Ami fó prioridade ba prática agrikultura sustentável</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Kafe Timor-Leste">
+                </div>
+            </div>
+        </section>
+
+        <!-- History Section -->
+        <section class="about-section alt-bg">
+            <div class="about-content reverse">
+                <div class="about-text">
+                    <h2><i class="fas fa-history"></i> Ita Nia Istória</h2>
+                    <p>Chafee Shop hahú ho idea simples ida: atu ajuda produtór kafe iha suku Oe-Cusse ne'ebé Marcos (fundadór) enkontra durante nia peskiza agrikultura iha tinan 2019.</p>
+                    <p>Marcos observa katak família sira prodús kafe ho kwalidade aas maibé la iha asesu ba merkadu no de'it depende ba intermediaáriu sira ne'ebé fó presiu ki'ik tebes.</p>
+                    <p>Husi ne'e, nia kria sistema e-commerce ne'ebé bele konekt direta produtór ho konsumidor, elimina intermediaáriu sira, no garante presiu ne'ebé justu ba produtór.</p>
+                    
+                    <h3><i class="fas fa-chart-line"></i> Dezenvolvimentu</h3>
+                    <p>Iha tinan 2020, ami hahú ho produtór 5 iha Ermera. Agora, ami servisu ho produtór 50+ iha distritu 6 (Ermera, Aileu, Maubisse, Ainaro, Liquiça, no Oe-Cusse).</p>
+                    <p>Iha tinan 2023, ami lansa sistema QR Code payment, halo ordena no pagamentu sai más fasil ba kliente sira.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1589820296156-2454bb8a6ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Produtór Kafe Timor">
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="about-section">
+            <h2 class="section-title">Ita Nia Ekipa</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-img" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80')"></div>
+                    <h3>Marcos da Silva</h3>
+                    <p class="member-role">Fundadór & CEO</p>
+                    <p>Agronomu ho esperiénsia 10 tinan iha setór agrikultura Timor-Leste.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-img" style="background-image: url('https://images.unsplash.com/photo-1494790108755-2616b786d4d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80')"></div>
+                    <h3>Maria de Jesus</h3>
+                    <p class="member-role">Gerente Operasionál</p>
+                    <p>Esperiénsia 8 tinan iha jestaun projetos desenvolvimento rural.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-img" style="background-image: url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80')"></div>
+                    <h3>João dos Santos</h3>
+                    <p class="member-role">Koordenadór Produsaun</p>
+                    <p>Esperiénsia 12 tinan ho produtór kafe, hatene prosesu tradisionál.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Section -->
+        <section class="about-section alt-bg">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2><i class="fas fa-chart-pie"></i> Ita Nia Impaktu</h2>
+                    
+                    <div class="impact-stats">
+                        <div class="stat">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Produtór Lokál</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">6</div>
+                            <div class="stat-label">Distritu</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">30%</div>
+                            <div class="stat-label">Aumentu Renda</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">1000+</div>
+                            <div class="stat-label">Kliente</div>
+                        </div>
+                    </div>
+                    
+                    <p>Husi tinan 2020 to'o agora, ami nia sistema ajuda aumenta rendimentu produtór kafe lokál ho mínimu 30%. Ida ne'e signifika katak família produtór sira bele investe liu tan sira nia atividade agrikultura, hasa'e sira nia kwalidade moris, no kontinua preserva kultura kafee Timor nian.</p>
+                    
+                    <a href="farmers.html" class="btn-primary">Haree Produtór Lokál <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1577471488278-16eec37ffcc2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Impactu agrikultura">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-coffee"></i>
+                    <h3>Chafee Shop</h3>
+                </div>
+                <p>Kafe Tradisional Timor-Leste. Servisu direta ho produtór lokál atu hasa'e agrikultura nasaun nian.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Ligasaun Rápidu</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">Sobre Nós</a></li>
+                    <li><a href="order.html">Menu & Ordena</a></li>
+                    <li><a href="farmers.html">Produtór Lokál</a></li>
+                    <li><a href="#">Termu no Kondisaun</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Kontaktu Ami</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> Av. Bispo Medeiros, Dili, Timor-Leste</li>
+                    <li><i class="fas fa-phone"></i> +670 333 4444</li>
+                    <li><i class="fas fa-envelope"></i> info@chafeeshop.tl</li>
+                    <li><i class="fas fa-clock"></i> Segunda - Sesta: 7:00 - 20:00</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <p>Asina ba ami nia newsletter atu hetan informasaun foun kona-ba kafe no promosaun.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Ita nia email" required>
+                    <button type="submit">Asina</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2023 Chafee Shop. Direitu hotu-hotu preserva. Website dedikadu ba produtór agrikultura Timor-Leste.</p>
+            <div class="payment-methods">
+                <i class="fas fa-qrcode" title="QR Code"></i>
+                <i class="fab fa-cc-visa" title="Visa"></i>
+                <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+                <i class="fas fa-mobile-alt" title="Mobile Payment"></i>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        // About page specific styles
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add team grid styles
+            const style = document.createElement('style');
+            style.textContent = `
+                .team-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                    gap: 2rem;
+                    max-width: 1200px;
+                    margin: 0 auto;
+                }
+                
+                .team-member {
+                    text-align: center;
+                    background-color: var(--white);
+                    border-radius: var(--radius);
+                    padding: 2rem;
+                    box-shadow: var(--shadow);
+                    transition: var(--transition);
+                }
+                
+                .team-member:hover {
+                    transform: translateY(-10px);
+                    box-shadow: var(--shadow-heavy);
+                }
+                
+                .member-img {
+                    width: 150px;
+                    height: 150px;
+                    border-radius: 50%;
+                    background-size: cover;
+                    background-position: center;
+                    margin: 0 auto 1.5rem;
+                    border: 5px solid var(--light);
+                }
+                
+                .member-role {
+                    color: var(--secondary);
+                    font-weight: 600;
+                    margin-bottom: 1rem;
+                }
+                
+                .impact-stats {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+                    gap: 2rem;
+                    margin: 2rem 0;
+                }
+                
+                .stat {
+                    text-align: center;
+                    background-color: var(--white);
+                    padding: 1.5rem;
+                    border-radius: var(--radius);
+                    box-shadow: var(--shadow);
+                }
+                
+                .stat-number {
+                    font-size: 2.5rem;
+                    font-weight: 700;
+                    color: var(--primary);
+                    margin-bottom: 0.5rem;
+                }
+                
+                .stat-label {
+                    font-size: 0.9rem;
+                    color: var(--text-light);
+                }
+            `;
+            document.head.appendChild(style);
+        });
+    </script>
+</body>
+</html>

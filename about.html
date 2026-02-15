@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chafee Shop - Sobre Nós</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-coffee"></i>
+                    <span>Chafee Shop</span>
+                </a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html" class="active"><i class="fas fa-info-circle"></i> Sobre Nós</a></li>
+                    <li><a href="order.html"><i class="fas fa-coffee"></i> Menu & Ordena</a></li>
+                    <li><a href="farmers.html"><i class="fas fa-users"></i> Produtór Lokál</a></li>
+                    <li><a href="#" id="cart-toggle"><i class="fas fa-shopping-cart"></i> Karréta (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn-language" id="language-btn">PT/TET</button>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Karréta Ordena</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="sidebar-cart-items">
+            <p class="empty-cart">Karréta ordena vaziu.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                Total: $<span id="sidebar-cart-total">0.00</span>
+            </div>
+            <button class="btn-checkout" id="checkout-btn">Checkout ho QR</button>
+            <button class="btn-clear" id="clear-cart">Hamoos karréta</button>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1 class="animate-on-scroll">Sobre <span class="highlight">Chafee Shop</span></h1>
+            <p class="animate-on-scroll animate-delay-1">Konese ami nia istória, misaun no valor sira</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Our Story -->
+        <section class="about-story">
+            <div class="story-content animate-on-scroll">
+                <h2 class="section-title">Ami nia Istória</h2>
+                <div class="story-grid">
+                    <div class="story-text">
+                        <p>Chafee Shop hahú iha tinan 2015 ho idea ki'ik: atu ajuda produtór kafe lokál iha Timor-Leste atu hetan merkadu ne'ebé justu no sustentável. Fundadór sira, grupu jovem timoroan ne'ebé preokupa ho futuru agrikultura kafe nian, hahú ho kompra ki'ik husi família produtór sira iha Ermera no Aileu.</p>
+                        <p>Ho tempu, ami expande rede ba distritu sira seluk hanesan Liquiçá, Manufahi no Bobonaro. Agora ami servisu direta ho produtór na'in-300 resin, ajuda sira hadi'a kualidade kafe, prosesa ho padraun internasionál, no promove kultura kafee Timor-Leste ba mundu.</p>
+                        <p>Chafee Shop la'ós de'it negósiu, maibé movimentu atu hasa'e dignidade agrikultor lokál no preserva patrimóniu kafee nasaun nian.</p>
+                    </div>
+                    <div class="story-image">
+                        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Produtór kafe Timor-Leste" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission & Vision -->
+        <section class="mission-vision">
+            <div class="mission-card animate-on-scroll">
+                <i class="fas fa-bullseye"></i>
+                <h3>Ami nia Misaun</h3>
+                <p>Fornese plataforma ne'ebé fasil ba konsumidor atu hetan kafe timoroan auténtiku, hodi garante produtór lokál simu presiu justu no suporta dezenvolvimentu komunidade agrikultura.</p>
+            </div>
+            <div class="vision-card animate-on-scroll animate-delay-1">
+                <i class="fas fa-eye"></i>
+                <h3>Ami nia Vizaun</h3>
+                <p>Hasa'e kafe Timor-Leste nu'udar kafe premium iha merkadu internasionál, ne'ebé rekonhesidu ho nia kualidade únika no istória riku husi produtór lokál.</p>
+            </div>
+        </section>
+
+        <!-- Values -->
+        <section class="values">
+            <h2 class="section-title animate-on-scroll">Valor Sira ne'ebé Ami Kaer Metin</h2>
+            <div class="values-grid">
+                <div class="value-item animate-on-scroll animate-delay-1">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <h4>Integridade</h4>
+                    <p>Transparénsia iha presu no prátika negósiu.</p>
+                </div>
+                <div class="value-item animate-on-scroll animate-delay-2">
+                    <i class="fas fa-leaf"></i>
+                    <h4>Sustentabilidade</h4>
+                    <p>Proteje ambiente no prátika agrikultura ne'ebé saudável.</p>
+                </div>
+                <div class="value-item animate-on-scroll animate-delay-3">
+                    <i class="fas fa-users"></i>
+                    <h4>Komunidade</h4>
+                    <p>Fortalece ligasaun entre produtór no konsumidor.</p>
+                </div>
+                <div class="value-item animate-on-scroll animate-delay-4">
+                    <i class="fas fa-star"></i>
+                    <h4>Kualidade</h4>
+                    <p>Standard aas ba kafe no servisu.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section animate-on-scroll">
+                <div class="footer-logo">
+                    <i class="fas fa-coffee"></i>
+                    <h3>Chafee Shop</h3>
+                </div>
+                <p>Kafe Tradisional Timor-Leste. Servisu direta ho produtór lokál atu hasa'e agrikultura nasaun nian.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-section animate-on-scroll animate-delay-1">
+                <h4>Ligasaun Rápidu</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">Sobre Nós</a></li>
+                    <li><a href="order.html">Menu & Ordena</a></li>
+                    <li><a href="farmers.html">Produtór Lokál</a></li>
+                    <li><a href="#">Termu no Kondisaun</a></li>
+                </ul>
+            </div>
+            <div class="footer-section animate-on-scroll animate-delay-2">
+                <h4>Kontaktu Ami</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> Av. Bispo Medeiros, Dili, Timor-Leste</li>
+                    <li><i class="fas fa-phone"></i> +670 333 4444</li>
+                    <li><i class="fas fa-envelope"></i> info@chafeeshop.tl</li>
+                    <li><i class="fas fa-clock"></i> Segunda - Sesta: 7:00 - 20:00</li>
+                </ul>
+            </div>
+            <div class="footer-section animate-on-scroll animate-delay-3">
+                <h4>Newsletter</h4>
+                <p>Asina ba ami nia newsletter atu hetan informasaun foun kona-ba kafe no promosaun.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Ita nia email" required>
+                    <button type="submit">Asina</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 Chafee Shop. Direitu hotu-hotu preserva. Website dedikadu ba produtór agrikultura Timor-Leste.</p>
+            <div class="payment-methods">
+                <i class="fas fa-qrcode" title="QR Code"></i>
+                <i class="fab fa-cc-visa" title="Visa"></i>
+                <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+                <i class="fas fa-mobile-alt" title="Mobile Payment"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

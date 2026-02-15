@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtu Agrikola - Kafe Chafee</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1><i class="fas fa-leaf"></i> Produtu Agrikola</h1>
+                <p class="slogan">Hasa'e produtu agrikola Timor-Leste nian</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Pájina Prinsipál</a></li>
+                <li><a href="animacoes.html" class="active"><i class="fas fa-leaf"></i> Produtu Agrikola</a></li>
+                <li><a href="pagamento-qr.html"><i class="fas fa-qrcode"></i> Pagamentu QR</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main>
+        <section class="animation-hero">
+            <div class="hero-content">
+                <h2><i class="fas fa-seedling"></i> Produtu Agrikola Timor-Leste</h2>
+                <p>Animasaun ne'e deskreve oinsá ita nia kafé ajuda dezenvolve agrikultura iha Timor-Leste. Kada kafé ne'ebé ita konsume kontribui ba produtór lokál sira.</p>
+                <div class="animation-controls">
+                    <button id="playAllAnimations" class="btn-primary">
+                        <i class="fas fa-play"></i> Play Animasaun Hotu
+                    </button>
+                    <button id="stopAnimations" class="btn-secondary">
+                        <i class="fas fa-stop"></i> Para Animasaun
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Animação 1: Ciclo Kafé -->
+        <section class="animation-section">
+            <h2 class="section-title">Ciclu Produsaun Kafé</h2>
+            <div class="animation-container">
+                <div class="animation-display" id="coffeeCycle">
+                    <div class="animation-stage">
+                        <div class="animation-item seed" id="seed">
+                            <i class="fas fa-seedling"></i>
+                            <p>Fini kafé</p>
+                        </div>
+                        <div class="animation-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="animation-item plant" id="plant">
+                            <i class="fas fa-tree"></i>
+                            <p>Ai-hakiak</p>
+                        </div>
+                        <div class="animation-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="animation-item harvest" id="harvest">
+                            <i class="fas fa-apple-alt"></i>
+                            <p>Koli buah</p>
+                        </div>
+                        <div class="animation-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="animation-item process" id="process">
+                            <i class="fas fa-industry"></i>
+                            <p>Prosesa</p>
+                        </div>
+                        <div class="animation-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="animation-item cup" id="cup">
+                            <i class="fas fa-coffee"></i>
+                            <p>Kafé prontu</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="animation-description">
+                    <h3>Oinsá kafé mai husi ai-hakiak to'o xikara</h3>
+                    <p>Kafé Timor-Leste nian presiza fulan 9 to'o tinan 3 atu sai fruitu. Depois de koli, fruitu tenke prosesa ho manual no natural. Kafé Timor nian ho sabor úniku tanba klima no rai ne'ebé肥沃.</p>
+                    <button class="btn-animate" data-animation="coffeeCycle">
+                        <i class="fas fa-play-circle"></i> Haree animasaun ciclu kafé
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Animação 2: Impactu Agrikultura -->
+        <section class="animation-section alt-bg">
+            <h2 class="section-title">Impactu ba Agrikultura Lokál</h2>
+            <div class="animation-container reverse">
+                <div class="animation-description">
+                    <h3>Oinsá ita nia konsumu kafé ajuda produtór lokál</h3>
+                    <p>Kada xikara kafé ne'ebé ita konsume iha Kafe Chafee, 30% husi folin bá direitamente ba produtór kafé. Osan ne'e ajuda sira atu:</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Hola sasan agrikultura foun</li>
+                        <li><i class="fas fa-check"></i> Hasa'e kwalidade kafé</li>
+                        <li><i class="fas fa-check"></i> Fó edukasaun ba familia produtór nian</li>
+                        <li><i class="fas fa-check"></i> Preserva ai-hakiak tradisionál</li>
+                    </ul>
+                    <button class="btn-animate" data-animation="impactAnimation">
+                        <i class="fas fa-chart-line"></i> Haree animasaun impaktu
+                    </button>
+                </div>
+                <div class="animation-display">
+                    <div class="impact-animation" id="impactAnimation">
+                        <div class="impact-item farmer">
+                            <div class="impact-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="impact-text">Produtór simu osan</div>
+                        </div>
+                        <div class="impact-arrow">
+                            <i class="fas fa-sync-alt fa-spin"></i>
+                        </div>
+                        <div class="impact-item invest">
+                            <div class="impact-icon">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <div class="impact-text">Investe iha ekipamentu</div>
+                        </div>
+                        <div class="impact-arrow">
+                            <i class="fas fa-sync-alt fa-spin"></i>
+                        </div>
+                        <div class="impact-item grow">
+                            <div class="impact-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="impact-text">Produsaun aumenta</div>
+                        </div>
+                        <div class="impact-arrow">
+                            <i class="fas fa-sync-alt fa-spin"></i>
+                        </div>
+                        <div class="impact-item community">
+                            <div class="impact-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="impact-text">Komunidade benefisia</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Produtos Agrícolas de Timor-Leste -->
+        <section class="products-section">
+            <h2 class="section-title">Produtu Agrikola Seluk husi Timor-Leste</h2>
+            <div class="products-container">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1592921870789-04563d55041c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Vanilla">
+                        <div class="product-overlay">
+                            <div class="product-animation">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Vanila</h3>
+                        <p>Vanila Timor nian ho aroma forte no natural. Produsaun iha distritu Liquiçá no Aileu.</p>
+                        <button class="btn-product" data-product="vanilla">
+                            <i class="fas fa-play"></i> Haree animasaun
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1574781330859-d0df3f6c3d8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Cacau">
+                        <div class="product-overlay">
+                            <div class="product-animation">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Kakaú</h3>
+                        <p>Kakaú husi Ataúro ho sabor riku. Uza ba halo chocolate lokál no kafé mocha.</p>
+                        <button class="btn-product" data-product="cacau">
+                            <i class="fas fa-play"></i> Haree animasaun
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Coconut">
+                        <div class="product-overlay">
+                            <div class="product-animation">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Niu (Kalapa)</h3>
+                        <p>Niu Timor nian uza ba halo mina, ai-manas, no koñserve rai-nain.</p>
+                        <button class="btn-product" data-product="niu">
+                            <i class="fas fa-play"></i> Haree animasaun
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Honey">
+                        <div class="product-overlay">
+                            <div class="product-animation">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bani (Bee)</h3>
+                        <p>Bani Timor nian prodús iha area ai-hakiak natural. Saúde di'ak no sabor úniku.</p>
+                        <button class="btn-product" data-product="bani">
+                            <i class="fas fa-play"></i> Haree animasaun
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voltar para Página Principal -->
+        <section class="back-to-home">
+            <h3>Ita boot interese atu order kafé?</h3>
+            <p>Bá página inísiu atu order kafé fresku husi produtór lokál sira.</p>
+            <a href="index.html" class="btn-primary">
+                <i class="fas fa-coffee"></i> Bá Pájina Menu Kafé
+            </a>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-leaf"></i> Produtu Agrikola</h3>
+                <p>Apoiu produtu agrikola Timor-Leste nian.</p>
+                <p>🌱 Hasa'e rai, hasa'e nasaun!</p>
+            </div>
+            <div class="footer-section">
+                <h3>Menu Rápidu</h3>
+                <ul>
+                    <li><a href="index.html">Pájina Prinsipál</a></li>
+                    <li><a href="animacoes.html">Produtu Agrikola</a></li>
+                    <li><a href="pagamento-qr.html">Pagamentu QR</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Kontaktu</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Dili, Timor-Leste</p>
+                <p><i class="fas fa-phone"></i> +670 123 456 789</p>
+                <p><i class="fas fa-envelope"></i> info@kafechafee.tl</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2023 Kafe Chafee. Direitu hotu-hotu preservadu. Website ne'e atu ajuda hasa'e produtu agrikola Timor-Leste nian.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/animacoes.js"></script>
+</body>
+</html>
